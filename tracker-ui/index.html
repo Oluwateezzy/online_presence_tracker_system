@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIGINT | Intelligence Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <div class="container">
+      <header>
+          <h1><span class="glitch" data-text="SIGINT">SIGINT</span> TRACKER</h1>
+          <p class="subtitle">Phase 2: Orbital Surveillance Interface</p>
+      </header>
+
+      <main>
+          <section class="config-panel">
+              <div class="card glass">
+                  <h2>Signal Auth</h2>
+                  <div class="input-group">
+                      <label for="userId">Agent Signature</label>
+                      <input type="text" id="userId" placeholder="AGENT_NAME" value="AGENT_010">
+                      <button id="connectBtn" class="btn-glow">INITIATE LINK</button>
+                  </div>
+              </div>
+
+              <div class="card glass">
+                  <h2>Target Intercept</h2>
+                  <div class="input-group">
+                      <label for="targetId">Watch ID (Target Number)</label>
+                      <input type="text" id="targetId" placeholder="TARGET_PHONE_ID">
+                      <button id="watchBtn" class="btn-glow" disabled>EXECUTE WATCH</button>
+                  </div>
+              </div>
+
+              <div class="status-card card glass">
+                  <h3>Link Integrity</h3>
+                  <div id="connectionStatus" class="status-indicator offline">NO SIGNAL</div>
+              </div>
+          </section>
+
+          <section class="dashboard">
+              <div class="feed-card card glass">
+                  <h3>Intel Stream</h3>
+                  <div id="eventFeed" class="feed-content">
+                      <div class="event-item system">System ready. Establish link to proceed.</div>
+                  </div>
+              </div>
+          </section>
+      </main>
+
+      <footer>
+          <div class="footer-content">
+              <span class="encryption-tag">🛡️ ENCRYPTED VITE LINK</span>
+              <span id="timestamp" class="mono"></span>
+          </div>
+      </footer>
+    </div>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
